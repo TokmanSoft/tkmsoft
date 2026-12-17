@@ -1,15 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noai, noimageai" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <title>PDF to Image - Privacy Policy | TKM Soft</title>
-  <meta
-    name="description"
-    content="Official Privacy Policy for PDF to Image: Fast & Offline by TKM Soft. 100% On-Device PDF rendering, zero cloud uploads, and strict document confidentiality."
-  />
+  <meta name="description"
+    content="Official Privacy Policy for PDF to Image: Fast & Offline by TKM Soft. 100% On-Device PDF rendering, zero cloud uploads, and strict document confidentiality." />
   <style>
     :root {
       --bg: #0A0F1D;
@@ -22,7 +21,9 @@
       --link: #60A5FA;
     }
 
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+    }
 
     body {
       margin: 0;
@@ -100,7 +101,8 @@
       padding-left: 12px;
     }
 
-    p, li {
+    p,
+    li {
       color: #D1D5DB;
       font-size: 1rem;
     }
@@ -143,7 +145,8 @@
       margin: 0;
     }
 
-    th, td {
+    th,
+    td {
       border: 1px solid var(--line);
       padding: 12px 14px;
       text-align: left;
@@ -173,24 +176,32 @@
         margin: 20px auto;
         padding: 0 16px;
       }
+
       .card {
         padding: 24px 16px;
         border-radius: 14px;
       }
+
       h1 {
         font-size: 1.65rem;
       }
+
       h2 {
         font-size: 1.2rem;
       }
+
       .badge {
         font-size: 0.75rem;
         padding: 3px 10px;
       }
-      p, li {
+
+      p,
+      li {
         font-size: 0.95rem;
       }
-      th, td {
+
+      th,
+      td {
         padding: 8px 10px;
         font-size: 0.85rem;
       }
@@ -206,6 +217,7 @@
     }
   </style>
 </head>
+
 <body>
   <div class="container">
     <div class="top-nav">
@@ -224,96 +236,130 @@
       </div>
 
       <div class="highlight-box">
-        <p><strong>Absolute Document Confidentiality Promise:</strong> PDF to Image operates on a strict <em>100% On-Device Processing Model</em>. Your PDF documents, bank statements, legal contracts, private invoices, and medical records are never uploaded to any remote server or cloud infrastructure. All processing and rendering occur solely on your device.</p>
+        <p><strong>Absolute Document Confidentiality Promise:</strong> PDF to Image operates on a strict <em>100%
+            On-Device Processing Model</em>. Your PDF documents, bank statements, legal contracts, private invoices, and
+          medical records are never uploaded to any remote server or cloud infrastructure. All processing and rendering
+          occur solely on your device.</p>
       </div>
 
       <h2>1. Local Processing & Zero File Transmission</h2>
-      <p>Unlike web-based or cloud-mediated converters that require uploading your private files to third-party servers, PDF to Image executes all rendering directly on your device:</p>
+      <p>Unlike web-based or cloud-mediated converters that require uploading your private files to third-party servers,
+        PDF to Image executes all rendering directly on your device:</p>
       <ul>
-        <li><strong>On-Device Rendering:</strong> All document conversion happens locally on your hardware. The contents of your documents never leave your phone or tablet.</li>
-        <li><strong>Temporary Processing Cache:</strong> Any interim image bitmaps created during multi-page rendering are stored temporarily in the application's isolated private cache directory and deleted automatically upon completion or cancellation.</li>
-        <li><strong>Zero Account Creation:</strong> No sign-up, email registration, or social profile linkage is required to convert documents.</li>
+        <li><strong>On-Device Rendering:</strong> All document conversion happens locally on your hardware. The contents
+          of your documents never leave your phone or tablet.</li>
+        <li><strong>Temporary Processing Cache:</strong> Any interim image bitmaps created during multi-page rendering
+          are stored temporarily in the application's isolated private cache directory and deleted automatically upon
+          completion or cancellation.</li>
+        <li><strong>Zero Account Creation:</strong> No sign-up, email registration, or social profile linkage is
+          required to convert documents.</li>
       </ul>
 
       <h2>2. Android Device Permissions & Technical Justifications</h2>
-      <p>PDF to Image requests only essential system capabilities mandated by Google Play compliance and modern Android scoped storage:</p>
+      <p>PDF to Image requests only essential system capabilities mandated by Google Play compliance and modern Android
+        scoped storage:</p>
       <div class="table-container">
-      <table>
-        <thead>
-          <tr>
-            <th>Permission</th>
-            <th>Type</th>
-            <th>Scope & Technical Purpose</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><code>android.permission.INTERNET</code> & <code>ACCESS_NETWORK_STATE</code></td>
-            <td>Normal</td>
-            <td>Required for Google Play Billing license checks, AdMob rewarded video loading, UMP consent synchronization, and Firebase crash reporting. It is never used to transmit document contents.</td>
-          </tr>
-          <tr>
-            <td><code>android.permission.POST_NOTIFICATIONS</code></td>
-            <td>Runtime (API 33+)</td>
-            <td>Used exclusively to display background conversion progress (Page X/Y) and notify you when image extraction or ZIP creation is complete.</td>
-          </tr>
-          <tr>
-            <td><code>android.permission.FOREGROUND_SERVICE</code> & <code>FOREGROUND_SERVICE_DATA_SYNC</code></td>
-            <td>Normal</td>
-            <td>Allows the background conversion service to continue processing large, multi-page documents smoothly when you switch apps.</td>
-          </tr>
-          <tr>
-            <td><code>android.permission.WAKE_LOCK</code></td>
-            <td>Normal</td>
-            <td>Prevents the device from sleeping during intensive multi-page document conversions.</td>
-          </tr>
-          <tr>
-            <td><code>READ / WRITE_EXTERNAL_STORAGE</code></td>
-            <td>Legacy</td>
-            <td>Required strictly on older Android devices to read selected PDFs and save output images into your Gallery. On modern Android versions, Scoped Storage is used without broad storage access.</td>
-          </tr>
-        </tbody>
-      </table>
+        <table>
+          <thead>
+            <tr>
+              <th>Permission</th>
+              <th>Type</th>
+              <th>Scope & Technical Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>android.permission.INTERNET</code> & <code>ACCESS_NETWORK_STATE</code></td>
+              <td>Normal</td>
+              <td>Required for Google Play Billing license checks, AdMob rewarded video loading, UMP consent
+                synchronization, and Firebase crash reporting. It is never used to transmit document contents.</td>
+            </tr>
+            <tr>
+              <td><code>android.permission.POST_NOTIFICATIONS</code></td>
+              <td>Runtime (API 33+)</td>
+              <td>Used exclusively to display background conversion progress (Page X/Y) and notify you when image
+                extraction or ZIP creation is complete.</td>
+            </tr>
+            <tr>
+              <td><code>android.permission.FOREGROUND_SERVICE</code> & <code>FOREGROUND_SERVICE_DATA_SYNC</code></td>
+              <td>Normal</td>
+              <td>Allows the background conversion service to continue processing large, multi-page documents smoothly
+                when you switch apps.</td>
+            </tr>
+            <tr>
+              <td><code>android.permission.WAKE_LOCK</code></td>
+              <td>Normal</td>
+              <td>Prevents the device from sleeping during intensive multi-page document conversions.</td>
+            </tr>
+            <tr>
+              <td><code>READ / WRITE_EXTERNAL_STORAGE</code></td>
+              <td>Legacy</td>
+              <td>Required strictly on older Android devices to read selected PDFs and save output images into your
+                Gallery. On modern Android versions, Scoped Storage is used without broad storage access.</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
 
       <h2>3. Third-Party Services & Telemetry</h2>
-      <p>PDF to Image integrates industry-standard Google services for monetization, license verification, and technical health:</p>
+      <p>PDF to Image integrates industry-standard Google services for monetization, license verification, and technical
+        health:</p>
       <ul>
-        <li><strong>Google Play In-App Billing:</strong> Processes optional weekly, yearly, and lifetime PRO licenses securely. TKM Soft never accesses or stores credit card numbers or banking data.</li>
-        <li><strong>Google User Messaging Platform (UMP):</strong> Manages European Economic Area (EEA), UK, and Swiss GDPR consent choices for personalized or non-personalized advertisements. Users can modify their privacy choices at any time from the app's menu.</li>
-        <li><strong>Google AdMob:</strong> Serves rewarded video ads (to grant bonus conversions) and occasional interstitial ads (with a built-in cooldown period). AdMob processes standard advertising identifiers (<code>AD_ID</code>) in compliance with the <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google Privacy Policy</a>.</li>
-        <li><strong>Firebase Analytics & Crashlytics:</strong> Collects anonymized system vitals, device model, OS version, and crash diagnostics to maintain stability. Diagnostic logs contain zero file names, document titles, or extracted image content.</li>
-        <li><strong>Firebase Remote Config:</strong> Dynamically adjusts performance safety limits to keep rendering smooth across diverse hardware.</li>
+        <li><strong>Google Play In-App Billing:</strong> Processes optional weekly, yearly, and lifetime PRO licenses
+          securely. TKM Soft never accesses or stores credit card numbers or banking data.</li>
+        <li><strong>Google User Messaging Platform (UMP):</strong> Manages European Economic Area (EEA), UK, and Swiss
+          GDPR consent choices for personalized or non-personalized advertisements. Users can modify their privacy
+          choices at any time from the app's menu.</li>
+        <li><strong>Google AdMob:</strong> Serves rewarded video ads (to grant bonus conversions) and occasional
+          interstitial ads (with a built-in cooldown period). AdMob processes standard advertising identifiers
+          (<code>AD_ID</code>) in compliance with the <a href="https://policies.google.com/technologies/ads"
+            target="_blank" rel="noopener">Google Privacy Policy</a>.</li>
+        <li><strong>Firebase Analytics & Crashlytics:</strong> Collects anonymized system vitals, device model, OS
+          version, and crash diagnostics to maintain stability. Diagnostic logs contain zero file names, document
+          titles, or extracted image content.</li>
+        <li><strong>Firebase Remote Config:</strong> Dynamically adjusts performance safety limits to keep rendering
+          smooth across diverse hardware.</li>
       </ul>
 
       <h2>4. Output File Storage & User Data Sovereignty</h2>
       <p>All converted images are saved directly to your device storage:</p>
       <ul>
-        <li><strong>Gallery Storage:</strong> Converted PNG, JPG, or WebP files are written to your public <code>Pictures/PDFtoImage</code> folder.</li>
+        <li><strong>Gallery Storage:</strong> Converted PNG, JPG, or WebP files are written to your public
+          <code>Pictures/PDFtoImage</code> folder.
+        </li>
         <li><strong>ZIP Archives:</strong> Multi-page archives are saved to your <code>Downloads/</code> directory.</li>
-        <li><strong>Full Deletion Control:</strong> You have complete ownership. Deleting images from your gallery or deleting the app permanently removes them. TKM Soft retains no copies.</li>
+        <li><strong>Full Deletion Control:</strong> You have complete ownership. Deleting images from your gallery or
+          deleting the app permanently removes them. TKM Soft retains no copies.</li>
       </ul>
 
       <h2>5. Children's Privacy</h2>
-      <p>PDF to Image is a general document utility suitable for students, professionals, and everyday users. It does not knowingly solicit or collect personal information from children under 13 (or under 16 in the EEA).</p>
+      <p>PDF to Image is a general document utility suitable for students, professionals, and everyday users. It does
+        not knowingly solicit or collect personal information from children under 13 (or under 16 in the EEA).</p>
 
       <h2>6. International Privacy Rights (GDPR & CCPA)</h2>
       <p>Under global data privacy laws including GDPR and CCPA:</p>
       <ul>
-        <li><strong>Right to Confidentiality:</strong> Because documents never leave your hardware, your confidentiality is guaranteed by design.</li>
-        <li><strong>Advertising Consent Management:</strong> You can reset or update your consent preferences anytime via <em>Options Menu &rarr; Privacy Choices</em> or via Android system ad settings.</li>
+        <li><strong>Right to Confidentiality:</strong> Because documents never leave your hardware, your confidentiality
+          is guaranteed by design.</li>
+        <li><strong>Advertising Consent Management:</strong> You can reset or update your consent preferences anytime
+          via <em>Options Menu &rarr; Privacy Choices</em> or via Android system ad settings.</li>
       </ul>
 
       <h2>7. Security Architecture</h2>
       <p>PDF to Image employs strict security measures to protect your system:</p>
       <ul>
-        <li><strong>Anti-Tamper & License Security:</strong> PRO license states are cryptographically validated locally to prevent unauthorized tampering.</li>
-        <li><strong>Application Hardening:</strong> Production builds are protected with industry-standard code shrinking and anti-tamper safeguards.</li>
-        <li><strong>Safe Resource Bounds:</strong> Built-in dimension safeguards shield your device from excessive resource usage on malformed PDFs.</li>
+        <li><strong>Anti-Tamper & License Security:</strong> PRO license states are cryptographically validated locally
+          to prevent unauthorized tampering.</li>
+        <li><strong>Application Hardening:</strong> Production builds are protected with industry-standard code
+          shrinking and anti-tamper safeguards.</li>
+        <li><strong>Safe Resource Bounds:</strong> Built-in dimension safeguards shield your device from excessive
+          resource usage on malformed PDFs.</li>
       </ul>
 
       <h2>8. Policy Updates & Contact</h2>
-      <p>We may update this Privacy Policy as needed to conform to Android platform updates or regulatory mandates. The latest version is always available at <a href="https://tkmsoft.com/pdftoimage-privacy.html">tkmsoft.com/pdftoimage-privacy.html</a>.</p>
+      <p>We may update this Privacy Policy as needed to conform to Android platform updates or regulatory mandates. The
+        latest version is always available at <a
+          href="https://tkmsoft.com/pdftoimage-privacy.html">tkmsoft.com/pdftoimage-privacy.html</a>.</p>
       <p>For questions or support regarding this Privacy Policy, please contact:</p>
       <p>
         <strong>TKM Soft — Burkan Emre Tokman</strong><br />
@@ -327,5 +373,5 @@
     </div>
   </div>
 </body>
-</html>
 
+</html>

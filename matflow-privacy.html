@@ -1,15 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noai, noimageai" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <title>MatFlow - Privacy Policy | TKM Soft</title>
-  <meta
-    name="description"
-    content="Official Privacy Policy for MatFlow: Stock & Recipe Cockpit by TKM Soft. Local-first architecture, sovereign cloud backup, and zero tracking of recipes or business inventory."
-  />
+  <meta name="description"
+    content="Official Privacy Policy for MatFlow: Stock & Recipe Cockpit by TKM Soft. Local-first architecture, sovereign cloud backup, and zero tracking of recipes or business inventory." />
   <style>
     :root {
       --bg: #0A0F1D;
@@ -22,7 +21,9 @@
       --link: #2DD4BF;
     }
 
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+    }
 
     body {
       margin: 0;
@@ -100,7 +101,8 @@
       padding-left: 12px;
     }
 
-    p, li {
+    p,
+    li {
       color: #D1D5DB;
       font-size: 1rem;
     }
@@ -143,7 +145,8 @@
       margin: 0;
     }
 
-    th, td {
+    th,
+    td {
       border: 1px solid var(--line);
       padding: 12px 14px;
       text-align: left;
@@ -173,24 +176,32 @@
         margin: 20px auto;
         padding: 0 16px;
       }
+
       .card {
         padding: 24px 16px;
         border-radius: 14px;
       }
+
       h1 {
         font-size: 1.65rem;
       }
+
       h2 {
         font-size: 1.2rem;
       }
+
       .badge {
         font-size: 0.75rem;
         padding: 3px 10px;
       }
-      p, li {
+
+      p,
+      li {
         font-size: 0.95rem;
       }
-      th, td {
+
+      th,
+      td {
         padding: 8px 10px;
         font-size: 0.85rem;
       }
@@ -206,6 +217,7 @@
     }
   </style>
 </head>
+
 <body>
   <div class="container">
     <div class="top-nav">
@@ -224,90 +236,132 @@
       </div>
 
       <div class="highlight-box">
-        <p><strong>Core Sovereign Privacy Promise:</strong> MatFlow is built on a strict <em>Local-First Architecture</em>. All your proprietary material formulas, secret recipe ratios, pricing structures, and inventory tallies are saved exclusively on your device. TKM Soft maintains no central database servers and has zero visibility into your trade secrets or workshop inventory.</p>
+        <p><strong>Core Sovereign Privacy Promise:</strong> MatFlow is built on a strict <em>Local-First
+            Architecture</em>. All your proprietary material formulas, secret recipe ratios, pricing structures, and
+          inventory tallies are saved exclusively on your device. TKM Soft maintains no central database servers and has
+          zero visibility into your trade secrets or workshop inventory.</p>
       </div>
 
       <h2>1. Architecture & Data Storage Model</h2>
       <p>MatFlow is engineered as an offline-first artisan productivity tool:</p>
       <ul>
-        <li><strong>Local On-Device Storage:</strong> All raw materials, recipe hierarchies, stock movements, and batch production histories are stored locally inside the application sandbox. This data never transfers to TKM Soft.</li>
-        <li><strong>Optional Google Drive Cloud Backup:</strong> MatFlow allows users to voluntarily connect their own personal Google Drive account to backup and restore encrypted database snapshots. These files reside exclusively in your personal Google Drive (AppData folder) and are protected by your Google account credentials. TKM Soft never accesses, copies, or views your Google Drive backup files.</li>
-        <li><strong>Zero Account Requirement:</strong> MatFlow requires no email registration, username, or cloud password to manage recipes or stock.</li>
+        <li><strong>Local On-Device Storage:</strong> All raw materials, recipe hierarchies, stock movements, and batch
+          production histories are stored locally inside the application sandbox. This data never transfers to TKM Soft.
+        </li>
+        <li><strong>Optional Google Drive Cloud Backup:</strong> MatFlow allows users to voluntarily connect their own
+          personal Google Drive account to backup and restore encrypted database snapshots. These files reside
+          exclusively in your personal Google Drive (AppData folder) and are protected by your Google account
+          credentials. TKM Soft never accesses, copies, or views your Google Drive backup files.</li>
+        <li><strong>Zero Account Requirement:</strong> MatFlow requires no email registration, username, or cloud
+          password to manage recipes or stock.</li>
       </ul>
 
       <h2>2. Android Device Permissions & Technical Justifications</h2>
-      <p>In adherence to Google Play developer standards and Android 15 runtime permission guidelines, MatFlow requests only the minimum hardware capabilities necessary to function:</p>
+      <p>In adherence to Google Play developer standards and Android 15 runtime permission guidelines, MatFlow requests
+        only the minimum hardware capabilities necessary to function:</p>
       <div class="table-container">
-      <table>
-        <thead>
-          <tr>
-            <th>Permission</th>
-            <th>Type</th>
-            <th>Purpose & Scope</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><code>android.permission.INTERNET</code></td>
-            <td>Normal</td>
-            <td>Required for Google Play In-App Billing verification, voluntary Google Drive cloud backup synchronization, AdMob rewarded video delivery, and Firebase crash diagnostics.</td>
-          </tr>
-          <tr>
-            <td><code>android.permission.POST_NOTIFICATIONS</code></td>
-            <td>Runtime</td>
-            <td>Used exclusively to deliver timely, user-requested warnings when material stock falls below custom critical thresholds, and to confirm background backup completions. Users may disable notifications at any time in system settings.</td>
-          </tr>
-          <tr>
-            <td><code>android.permission.RECEIVE_BOOT_COMPLETED</code></td>
-            <td>Normal</td>
-            <td>Allows the app to reschedule periodic local background stock safety checks and automated backup routines after device reboot.</td>
-          </tr>
-          <tr>
-            <td><code>com.android.vending.BILLING</code></td>
-            <td>Normal</td>
-            <td>Facilitates secure, optional one-time In-App Purchases (MatFlow Pro) via Google Play's native billing system.</td>
-          </tr>
-        </tbody>
-      </table>
+        <table>
+          <thead>
+            <tr>
+              <th>Permission</th>
+              <th>Type</th>
+              <th>Purpose & Scope</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>android.permission.INTERNET</code></td>
+              <td>Normal</td>
+              <td>Required for Google Play In-App Billing verification, voluntary Google Drive cloud backup
+                synchronization, AdMob rewarded video delivery, and Firebase crash diagnostics.</td>
+            </tr>
+            <tr>
+              <td><code>android.permission.POST_NOTIFICATIONS</code></td>
+              <td>Runtime</td>
+              <td>Used exclusively to deliver timely, user-requested warnings when material stock falls below custom
+                critical thresholds, and to confirm background backup completions. Users may disable notifications at
+                any time in system settings.</td>
+            </tr>
+            <tr>
+              <td><code>android.permission.RECEIVE_BOOT_COMPLETED</code></td>
+              <td>Normal</td>
+              <td>Allows the app to reschedule periodic local background stock safety checks and automated backup
+                routines after device reboot.</td>
+            </tr>
+            <tr>
+              <td><code>com.android.vending.BILLING</code></td>
+              <td>Normal</td>
+              <td>Facilitates secure, optional one-time In-App Purchases (MatFlow Pro) via Google Play's native billing
+                system.</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
 
       <h2>3. Third-Party Services & Telemetry</h2>
-      <p>To provide optional monetization, secure digital transactions, and app stability, MatFlow integrates the following verified Google services:</p>
+      <p>To provide optional monetization, secure digital transactions, and app stability, MatFlow integrates the
+        following verified Google services:</p>
       <ul>
-        <li><strong>Google Play In-App Billing:</strong> Handles transactions for the optional "MatFlow Pro" license. All payment credentials and financial transactions are securely managed by Google. TKM Soft never accesses or stores credit card numbers, bank accounts, or billing addresses.</li>
-        <li><strong>Google AdMob (Rewarded Video Only):</strong> MatFlow strictly prohibits disruptive banner ads or forced popups. Rewarded video advertisements are offered purely on a voluntary basis to grant temporary bonus material or export allowances in the free tier. AdMob may process device identifiers (such as the standard Android Advertising ID - <code>AD_ID</code>) and diagnostic signals in accordance with the <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google Advertising Privacy Policy</a>.</li>
-        <li><strong>Firebase Analytics & Crashlytics:</strong> Collects aggregated, non-personally identifiable diagnostic events, app performance metrics, and crash diagnostics to maintain stability. No recipe data, material names, or business values are ever included in diagnostic logs.</li>
-        <li><strong>Google Drive API:</strong> If you explicitly initiate a cloud backup, the official Google Drive client library establishes an authenticated connection directly between your device and Google's servers. TKM Soft acts solely as client software and holds no intermediary servers.</li>
+        <li><strong>Google Play In-App Billing:</strong> Handles transactions for the optional "MatFlow Pro" license.
+          All payment credentials and financial transactions are securely managed by Google. TKM Soft never accesses or
+          stores credit card numbers, bank accounts, or billing addresses.</li>
+        <li><strong>Google AdMob (Rewarded Video Only):</strong> MatFlow strictly prohibits disruptive banner ads or
+          forced popups. Rewarded video advertisements are offered purely on a voluntary basis to grant temporary bonus
+          material or export allowances in the free tier. AdMob may process device identifiers (such as the standard
+          Android Advertising ID - <code>AD_ID</code>) and diagnostic signals in accordance with the <a
+            href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google Advertising
+            Privacy Policy</a>.</li>
+        <li><strong>Firebase Analytics & Crashlytics:</strong> Collects aggregated, non-personally identifiable
+          diagnostic events, app performance metrics, and crash diagnostics to maintain stability. No recipe data,
+          material names, or business values are ever included in diagnostic logs.</li>
+        <li><strong>Google Drive API:</strong> If you explicitly initiate a cloud backup, the official Google Drive
+          client library establishes an authenticated connection directly between your device and Google's servers. TKM
+          Soft acts solely as client software and holds no intermediary servers.</li>
       </ul>
 
       <h2>4. Data Retention, Export & Complete Destruction</h2>
       <p>We believe in absolute user data sovereignty:</p>
       <ul>
-        <li><strong>Local Data Deletion:</strong> You can completely and irreversibly wipe all inventory records, custom recipes, and batch histories at any moment by using the in-app "Reset Database" option or clearing app storage in Android Settings. Uninstalling MatFlow removes all local data immediately.</li>
-        <li><strong>Cloud Backup Destruction:</strong> If you created Google Drive backups, you retain total ownership. You can permanently delete the backup archive directly through Google Drive or revoke MatFlow's access via your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google Account Security Permissions</a>.</li>
-        <li><strong>CSV Export:</strong> You can export your inventory and production logs to standard CSV files at any time for external backup or migration.</li>
+        <li><strong>Local Data Deletion:</strong> You can completely and irreversibly wipe all inventory records, custom
+          recipes, and batch histories at any moment by using the in-app "Reset Database" option or clearing app storage
+          in Android Settings. Uninstalling MatFlow removes all local data immediately.</li>
+        <li><strong>Cloud Backup Destruction:</strong> If you created Google Drive backups, you retain total ownership.
+          You can permanently delete the backup archive directly through Google Drive or revoke MatFlow's access via
+          your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google Account Security
+            Permissions</a>.</li>
+        <li><strong>CSV Export:</strong> You can export your inventory and production logs to standard CSV files at any
+          time for external backup or migration.</li>
       </ul>
 
       <h2>5. Children's Privacy</h2>
-      <p>MatFlow is an industrial and artisan productivity application designed for adults, craftspeople, and workshop operators. It is not directed toward children under 13 years of age (or under 16 in the European Economic Area). We do not knowingly solicit or collect personal information from children.</p>
+      <p>MatFlow is an industrial and artisan productivity application designed for adults, craftspeople, and workshop
+        operators. It is not directed toward children under 13 years of age (or under 16 in the European Economic Area).
+        We do not knowingly solicit or collect personal information from children.</p>
 
       <h2>6. International Data Protection Rights (GDPR & CCPA)</h2>
-      <p>Under regulations including the EU General Data Protection Regulation (GDPR) and the California Consumer Privacy Act (CCPA):</p>
+      <p>Under regulations including the EU General Data Protection Regulation (GDPR) and the California Consumer
+        Privacy Act (CCPA):</p>
       <ul>
-        <li><strong>Right to Access & Portability:</strong> Because your data resides solely on your device, you have instant access to export your data via built-in CSV generators at any time.</li>
-        <li><strong>Right to Erasure ("Right to Be Forgotten"):</strong> Deleting local storage or uninstalling the app permanently purges all stored information without needing to contact us.</li>
-        <li><strong>Right to Object:</strong> You can opt out of personalized advertisements via your Android device settings (<em>Settings &rarr; Google &rarr; Ads &rarr; Delete advertising ID</em>).</li>
+        <li><strong>Right to Access & Portability:</strong> Because your data resides solely on your device, you have
+          instant access to export your data via built-in CSV generators at any time.</li>
+        <li><strong>Right to Erasure ("Right to Be Forgotten"):</strong> Deleting local storage or uninstalling the app
+          permanently purges all stored information without needing to contact us.</li>
+        <li><strong>Right to Object:</strong> You can opt out of personalized advertisements via your Android device
+          settings (<em>Settings &rarr; Google &rarr; Ads &rarr; Delete advertising ID</em>).</li>
       </ul>
 
       <h2>7. Security Safeguards</h2>
       <p>MatFlow enforces enterprise-grade application security:</p>
       <ul>
-        <li><strong>Strict Transport Security:</strong> Unencrypted HTTP traffic is prohibited. All network communications with Google services use modern transport encryption.</li>
-        <li><strong>Application Security Hardening:</strong> Production builds undergo industry-standard code protection and anti-tamper safeguards to protect your data and application integrity.</li>
+        <li><strong>Strict Transport Security:</strong> Unencrypted HTTP traffic is prohibited. All network
+          communications with Google services use modern transport encryption.</li>
+        <li><strong>Application Security Hardening:</strong> Production builds undergo industry-standard code protection
+          and anti-tamper safeguards to protect your data and application integrity.</li>
       </ul>
 
       <h2>8. Policy Updates & Contact</h2>
-      <p>We may periodically update this policy to reflect new Android OS specifications or feature additions. Significant changes will be noted on this webpage.</p>
+      <p>We may periodically update this policy to reflect new Android OS specifications or feature additions.
+        Significant changes will be noted on this webpage.</p>
       <p>For questions or support regarding this Privacy Policy or MatFlow data practices, please contact:</p>
       <p>
         <strong>TKM Soft — Burkan Emre Tokman</strong><br />
@@ -321,5 +375,5 @@
     </div>
   </div>
 </body>
-</html>
 
+</html>
